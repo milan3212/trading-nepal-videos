@@ -4,7 +4,7 @@ import sys,json,os,html
 from playwright.sync_api import sync_playwright
 H=os.path.dirname(os.path.abspath(__file__));os.chdir(H)
 name=sys.argv[1];posts=json.load(open(f'days/{name}.json'));out=f'../reels/{name}';os.makedirs(out,exist_ok=True)
-F=''.join(f"@font-face{{font-family:Mukta;font-weight:{w};src:url(assets/mukta-{s}-{w}-normal.woff2);unicode-range:{'U+0900-097F,U+200C-200D,U+25CC' if s=='devanagari' else 'U+0000-00FF,U+2000-206F,U+20B9,U+2212,U+00F7'}}}" for w in(400,600,700,800) for s in('devanagari','latin'))
+F=''.join(f"@font-face{{font-family:Mukta;font-weight:{w};src:url(../assets/mukta-{s}-{w}-normal.woff2);unicode-range:{'U+0900-097F,U+200C-200D,U+25CC' if s=='devanagari' else 'U+0000-00FF,U+2000-206F,U+20B9,U+2212,U+00F7'}}}" for w in(400,600,700,800) for s in('devanagari','latin'))
 def page(p):
     e=lambda k:html.escape(p.get(k,'')).replace('\n','<br>')
     return f"""<!doctype html><meta charset=utf8><style>{F}*{{margin:0;box-sizing:border-box}}body{{width:1080px;height:1350px;background:{p['bg']};color:#FFFDF6;font-family:Mukta;padding:70px 80px;position:relative}}
