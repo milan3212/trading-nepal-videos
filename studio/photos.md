@@ -3,14 +3,9 @@
 Format: studio/days/YYYY-MM-DD-photos.json, render with `python3 studio/photo.py YYYY-MM-DD-photos`, post with facebook_organic_create_photo_post (image_url = raw link of the PNG).
 
 ## Books (next first; move to Done after use)
-One Up On Wall Street, Peter Lynch | बुझेको व्यापारबाट खोज सुरु, तर हिसाब पनि हेर्ने
-The Little Book of Common Sense Investing, John Bogle | कम खर्चको index fund लामो समयमा बलियो
-A Random Walk Down Wall Street, Burton Malkiel | छोटो समयको भाउ अनुमान गर्न गाह्रो
-Reminiscences of a Stock Operator, Edwin Lefèvre | लोभ र डरले ठूला ट्रेडरलाई पनि डुबाउँछ
 Trading in the Zone, Mark Douglas | एक ट्रेड होइन, सम्भावनामा सोच्ने
 Market Wizards, Jack Schwager | सफल ट्रेडर पहिला जोखिम हेर्छन्
 How to Make Money in Stocks, William O'Neil | घाटा सानो छँदै काट्ने
-The Most Important Thing, Howard Marks | सबैले बेवास्ता गरेको जोखिम नै ठूलो
 Thinking, Fast and Slow, Daniel Kahneman | घाटाको पीडा नाफाको खुसीभन्दा ठूलो
 The Richest Man in Babylon, George S. Clason | आम्दानीको भाग पहिला आफैँलाई बचत
 Security Analysis, Benjamin Graham and David Dodd | वित्तीय विवरण पढेर मोल निकाल्ने
@@ -21,7 +16,7 @@ The Little Book That Still Beats the Market, Joel Greenblatt | राम्र�
 The Millionaire Next Door, Thomas Stanley and William Danko | धेरै धनी मानिस साधारण जीवन बिताउँछन्
 
 ## Share words and ideas (next first)
-P/B ratio; Market cap; Dividend yield; ROE; Face value र market price; NAV; Bonus र right; Volume; Support; Resistance; Stop loss; Risk-reward; Diversification; Compounding; Inflation; Emergency fund; Index; Bull र bear; तपाईंले पहिलो सेयर कुन किन्नुभयो? (comment question post)
+Face value र market price; NAV; Bonus र right; Volume; Support; Resistance; Stop loss; Risk-reward; Diversification; Compounding; Inflation; Emergency fund; Index; Bull र bear; तपाईंले पहिलो सेयर कुन किन्नुभयो? (comment question post)
 
 ## Done
-Rich Dad Poor Dad (2026-12-22); EPS (2026-12-22); The Psychology of Money (2026-12-22, night post); P/E ratio (पहिले नै प्रयोग); The Intelligent Investor - margin of safety (2026-12-23); Book value (2026-12-23); Common Stocks and Uncommon Profits (2026-12-23)
+Rich Dad Poor Dad (2026-12-22); EPS (2026-12-22); The Psychology of Money (2026-12-22, night post); P/E ratio (पहिले नै प्रयोग); The Intelligent Investor - margin of safety (2026-12-23); Book value (2026-12-23); Common Stocks and Uncommon Profits (2026-12-23); One Up On Wall Street, Little Book of Common Sense Investing, The Most Important Thing (पहिले नै night post मा प्रयोग); P/B ratio, Market cap, Dividend yield (पहिले नै प्रयोग); A Random Walk Down Wall Street (2026-12-24); ROE (2026-12-24); Reminiscences of a Stock Operator (2026-12-24, 18:00)
