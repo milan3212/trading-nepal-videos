@@ -1,5 +1,5 @@
-const fr=(b,f,buy,sell,q)=>el(110,0,860,0,b,'left',`<div style="display:flex;justify-content:space-between;font-size:46px;font-weight:800;padding:18px 34px 6px;gap:20px;border-top:3px solid #E4DDCC"><span style="color:${G}">Buyer ${buy}</span><span style="color:${R}">Seller ${sell}</span><span style="white-space:nowrap">${q} कित्ता</span></div>`,'',`data-f="${f}"`);
-V.push({file:'broker-floorsheet',bg:'#1E293B',fg:W,title:'Floorsheet',beats:[
+const fr=(b,f,buy,sell,q)=>el(110,0,860,0,b,'left',`<div style="display:flex;justify-content:space-between;font-size:46px;font-weight:800;padding:18px 34px 6px;gap:20px;border-top:3px solid #E4DDCC"><span style="color:${G}">Buyer ${buy}</span><span style="color:${R}">Seller ${sell}</span><span style="white-space:nowrap;color:${I}">${q} कित्ता</span></div>`,'',`data-f="${f}"`);
+V.push({file:'broker-floorsheet-v2',bg:'#1E293B',fg:W,title:'Floorsheet',beats:[
  ['Broker ले धेरै किन्यो, अब भाउ बढ्छ? सधैँ होइन!','ब्रोकरले धेरै किन्यो, अब भाउ बढ्छ? सधैँ होइन!'],
  ['Floorsheet मा हरेक कारोबार देखिन्छ: कुन broker ले किन्यो, कुनले बेच्यो।','फ्लोरसिटमा हरेक कारोबार देखिन्छ, कुन ब्रोकरले किन्यो, कुनले बेच्यो।'],
  ['एउटै broker ले लगातार धेरै किने, त्यसलाई accumulation भन्छन्।','एउटै ब्रोकरले लगातार धेरै किने, त्यसलाई एक्युमुलेसन भन्छन्।'],
