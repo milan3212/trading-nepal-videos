@@ -5,7 +5,7 @@ Rules: educational only; no broker names, signals, referral links, profit screen
 
 1 Stop loss hit, then price reversed (liquidity under obvious lows) - DONE
 2 74-89% of retail CFD accounts lose money (ESMA): 3 reasons - DONE
-3 Revenge trading: one loss, five trades; rule: 2 losses = stop
+3 Revenge trading: one loss, five trades; rule: 2 losses = stop - DONE
 4 Leverage 1:100: a 1% move wipes the margin
 5 Gold fact: XAUUSD is USD per troy ounce; 1 oz = 31.1 g, 1 tola = 11.66 g, 1 oz ≈ 2.67 tola
 6 Moving the stop loss turns -20 into -60
