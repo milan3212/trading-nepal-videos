@@ -8,7 +8,7 @@ V.push(
  ['यस्तै हिसाबका लागि फलो गर्नुहोस्।','यस्तै हिसाबका लागि, फलो गर्नुहोस्।']],
 scenes:[
  [0,tx(70,280,940,112,0,'now','हरेक ट्रेडमा<br><span style="color:'+Y+'">१% मात्र</span> घाटा',`${C}font-weight:800;line-height:1.12`)+
-  card(110,620,860,380,0,'now',`<div style="${C}font-size:54px;font-weight:700;color:${S};padding-top:46px">तपाईंको पैसा</div><div style="${C}font-size:150px;font-weight:800;line-height:1.3;color:${R}">रु ${cnt(100000,49484)}</div>`,'','data-float="1"')+
+  card(110,620,860,380,0,'now',`<div style="${C}font-size:54px;font-weight:700;color:${S};padding-top:46px">तपाईंको पैसा</div><div style="${C}font-size:150px;font-weight:800;line-height:1.3;color:${R}">रु ${cnt(100000,49484)}</div>`,'','data-float="1" data-f="0.001"')+
   stamp(190,1060,700,92,1,'७० ट्रेडपछि: आधा!',Y,I,.1)],
  [2,tx(70,290,940,90,2,'up','उदाहरण',`${C}font-weight:800`)+
   [[150,'सुरु','१ लाख',620,'#E5E7EB',2,0],[420,'३५ ट्रेड','७०,३४५',436,Y,2,.35],[690,'७० ट्रेड','४९,४८४',307,R,2,.7]].map(([x,l,v,h,c,b,f])=>el(x+15,1180-h,210,h,b,'growY','',`background:${c};border-radius:16px 16px 0 0`,`data-f="${f}"`)+tx(x,1195,240,48,b,'up',l,`${C}font-weight:800`,`data-f="${f}"`)+tx(x,1180-h-76,240,56,b,'up',v,`${C}font-weight:800`,`data-f="${f+.1}"`)).join('')],
