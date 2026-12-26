@@ -35,7 +35,11 @@ def check():
             raw=b[-1];s=fix(raw)
             if re.search(r'[0-9०-९A-Za-z%/]',s):print(f'PROBLEM video {n} beat {k}: digits or Latin letters in the voice text: {raw}')
             print(n,k,s,'|',' '.join(''.join(x) for x in m.phonemize(s)))
-            x=np.concatenate([c.audio_float_array for c in m.synthesize(s,SynthesisConfig(length_scale=1.03,noise_scale=.6,noise_w_scale=.7))])
+            hook=k==0
+            if hook and not s.rstrip().endswith(('?','!','?!')):print(f'PROBLEM video {n} beat 0: end the hook line with ? or ! so it sounds confident: {raw}')
+            cf=SynthesisConfig(length_scale=.92,noise_scale=.85,noise_w_scale=.9) if hook else SynthesisConfig(length_scale=1.03,noise_scale=.6,noise_w_scale=.7)
+            x=np.concatenate([c.audio_float_array for c in m.synthesize(s,cf)])
+            if hook:x=np.tanh(x*1.6)/np.tanh(1.6)
             e=np.where(np.abs(x)>.015)[0];x=x[max(0,e[0]-400):e[-1]+1800]
             gap=.42 if k+1 in v['sc'] else(.12 if s.endswith(',') else .25)
             L=len(x)/22050;T.append([round(t,3),round(t+L,3)]);buf.append((t,x));t+=L+gap
