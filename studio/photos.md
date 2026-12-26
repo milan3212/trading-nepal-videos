@@ -3,13 +3,10 @@
 Format: studio/days/YYYY-MM-DD-photos.json, render with `python3 studio/photo.py YYYY-MM-DD-photos`, post with facebook_organic_create_photo_post (image_url = raw link of the PNG).
 
 ## Books (next first; move to Done after use)
-The Essays of Warren Buffett, Lawrence Cunningham (ed.) | आफूले बुझ्ने दायराभित्र लगानी
-Fooled by Randomness, Nassim Nicholas Taleb | भाग्यलाई सीप नठान्ने
-The Little Book That Still Beats the Market, Joel Greenblatt | राम्रो कम्पनी, सस्तो भाउ
 The Millionaire Next Door, Thomas Stanley and William Danko | धेरै धनी मानिस साधारण जीवन बिताउँछन्
 
 ## Share words and ideas (next first)
-Bonus र right; Volume; Support; Resistance; Stop loss; Risk-reward; Diversification; Compounding; Inflation; Emergency fund; Index; Bull र bear; तपाईंले पहिलो सेयर कुन किन्नुभयो? (comment question post)
+Support; Resistance; Stop loss; Risk-reward; Diversification; Compounding; Inflation; Emergency fund; Index; Bull र bear; तपाईंले पहिलो सेयर कुन किन्नुभयो? (comment question post)
 
 ## Done
-Rich Dad Poor Dad (2026-12-22); EPS (2026-12-22); The Psychology of Money (2026-12-22, night post); P/E ratio (पहिले नै प्रयोग); The Intelligent Investor - margin of safety (2026-12-23); Book value (2026-12-23); Common Stocks and Uncommon Profits (2026-12-23); One Up On Wall Street, Little Book of Common Sense Investing, The Most Important Thing (पहिले नै night post मा प्रयोग); P/B ratio, Market cap, Dividend yield (पहिले नै प्रयोग); A Random Walk Down Wall Street (2026-12-24); ROE (2026-12-24); Reminiscences of a Stock Operator (2026-12-24, 18:00); Trading in the Zone (पहिले नै 2026-12-24 night post मा प्रयोग); Market Wizards (2026-12-25); Face value र market price (2026-12-25); How to Make Money in Stocks (2026-12-25, 18:00); Thinking, Fast and Slow, The Richest Man in Babylon (पहिले नै प्रयोग, छोडियो); Security Analysis (2026-12-26); NAV (2026-12-26); Technical Analysis of the Financial Markets (2026-12-26, 18:00)
+Rich Dad Poor Dad (2026-12-22); EPS (2026-12-22); The Psychology of Money (2026-12-22, night post); P/E ratio (पहिले नै प्रयोग); The Intelligent Investor - margin of safety (2026-12-23); Book value (2026-12-23); Common Stocks and Uncommon Profits (2026-12-23); One Up On Wall Street, Little Book of Common Sense Investing, The Most Important Thing (पहिले नै night post मा प्रयोग); P/B ratio, Market cap, Dividend yield (पहिले नै प्रयोग); A Random Walk Down Wall Street (2026-12-24); ROE (2026-12-24); Reminiscences of a Stock Operator (2026-12-24, 18:00); Trading in the Zone (पहिले नै 2026-12-24 night post मा प्रयोग); Market Wizards (2026-12-25); Face value र market price (2026-12-25); How to Make Money in Stocks (2026-12-25, 18:00); Thinking, Fast and Slow, The Richest Man in Babylon (पहिले नै प्रयोग, छोडियो); Security Analysis (2026-12-26); NAV (2026-12-26); Technical Analysis of the Financial Markets (2026-12-26, 18:00); The Essays of Warren Buffett (2026-12-27); Fooled by Randomness (पहिले नै 2026-12-27 को रातको पोस्टमा प्रयोग, छोडियो); Bonus र right (पहिले नै प्रयोग, छोडियो); Volume (2026-12-27); The Little Book That Still Beats the Market (2026-12-27, 18:00)
