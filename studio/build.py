@@ -30,7 +30,7 @@ def check():
     m=PiperVoice.load('assets/voice/ne_NP-chitwan-medium.onnx','assets/voice/ne_NP-chitwan-medium.onnx.json')
     tm=[]
     for n,v in enumerate(VV):
-        t=.25;T=[];buf=[]
+        t=.05;T=[];buf=[]
         for k,b in enumerate(v['beats']):
             raw=b[-1];s=fix(raw)
             if re.search(r'[0-9०-९A-Za-z%/]',s):print(f'PROBLEM video {n} beat {k}: digits or Latin letters in the voice text: {raw}')
