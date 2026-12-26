@@ -25,6 +25,18 @@ def openpage(p):
     pg.goto(f'file://{H}/page.html');pg.add_script_tag(path=src);return b,pg
 def load(pg,i,d):
     ev=pg.evaluate('([i,t,d])=>load(i,t,d)',[i,d['T'],d['D']]);pg.evaluate('setT(0)');pg.wait_for_timeout(400);pg.evaluate('document.fonts.ready.then(()=>1)');return ev
+SERIOUS=('घाटा','ठगी','सावधान','डुब','गायब','जोखिम','धम्की','पक्राउ','हार','गल्ती','नोक्सान','खतरा')
+def moodfx(x,s,hook):
+    import tempfile,os
+    e=s.rstrip()
+    if hook or e.endswith('!'):p,t,g=1.10,1.06,3.0
+    elif any(w in s for w in SERIOUS):p,t,g=0.94,0.95,0.5
+    elif e.endswith('?'):p,t,g=1.06,1.0,1.5
+    else:return x
+    d=tempfile.mkdtemp();a=os.path.join(d,'a.wav');b=os.path.join(d,'b.wav')
+    wavfile.write(a,22050,(np.clip(x,-1,1)*32767).astype(np.int16))
+    subprocess.run(['ffmpeg','-v','error','-y','-i',a,'-af',f'rubberband=pitch={p}:tempo={t},volume={g}dB','-ar','22050','-ac','1',b],check=True)
+    sr,y=wavfile.read(b);return np.tanh(y.astype(np.float32)/32767*1.2)/np.tanh(1.2)
 def check():
     from piper_tts import PiperVoice,SynthesisConfig
     m=PiperVoice.load('assets/voice/ne_NP-chitwan-medium.onnx','assets/voice/ne_NP-chitwan-medium.onnx.json')
@@ -40,6 +52,7 @@ def check():
             cf=SynthesisConfig(length_scale=.92,noise_scale=.85,noise_w_scale=.9) if hook else SynthesisConfig(length_scale=1.03,noise_scale=.6,noise_w_scale=.7)
             x=np.concatenate([c.audio_float_array for c in m.synthesize(s,cf)])
             if hook:x=np.tanh(x*1.6)/np.tanh(1.6)
+            x=moodfx(x,s,hook)
             e=np.where(np.abs(x)>.015)[0];x=x[max(0,e[0]-400):e[-1]+1800]
             gap=.42 if k+1 in v['sc'] else(.12 if s.endswith(',') else .25)
             L=len(x)/22050;T.append([round(t,3),round(t+L,3)]);buf.append((t,x));t+=L+gap
