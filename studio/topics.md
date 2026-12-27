@@ -9,7 +9,7 @@ float / संस्थापक र सर्वसाधारण सेयर
 
 # Queue: night series (trading lessons, famous investors, books)
 Trading: (खाली, नयाँ थप्नुहोस्)
-Investors (documented facts only, from at least two good sources): Nicolas Darvas (उनको कमाइको दाबी विवादित, 1960 मा NY Attorney General ले प्रश्न उठाएका); Howard Marks; Seth Klarman; Geraldine Weiss; Buffett को Dexter Shoe गल्ती (बफेटको १ डिसेम्बर २०२६ मा निधन भएको समाचार; समाचारको नजिक नबनाउने)
+Investors (documented facts only, from at least two good sources): Nicolas Darvas (उनको कमाइको दाबी विवादित, 1960 मा NY Attorney General ले प्रश्न उठाएका); Howard Marks; Seth Klarman; Geraldine Weiss; Buffett को Dexter Shoe गल्ती (बफेटको निधनको समाचार आएको छ; समाचारको नजिक नबनाउने, मिति जाँच्नुहोस्)
 Books (one idea each, own words, no long quotes): The Little Book of Common Sense Investing
 
 # Queue: mindset
