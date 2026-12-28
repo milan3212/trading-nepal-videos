@@ -9,7 +9,7 @@ Rules: educational only; no broker names, signals, referral links, profit screen
 4 Leverage 1:100: a 1% move wipes the margin - DONE
 5 Gold fact: XAUUSD is USD per troy ounce; 1 oz = 31.1 g, 1 tola = 11.66 g, 1 oz ≈ 2.67 tola - DONE
 6 Moving the stop loss turns -20 into -60 - DONE
-7 POV: bought the top (FOMO), the next bus comes
+7 POV: bought the top (FOMO), the next bus comes - DONE
 8 Support becomes resistance (role reversal, not always)
 9 10 losses in a row: 10% risk leaves 35%, 1% risk leaves 90%
 10 Gold lot size: at many brokers 1 lot = 100 oz; $1 move = $100 (0.01 lot = $1); check the broker
