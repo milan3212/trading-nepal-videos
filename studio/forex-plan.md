@@ -11,7 +11,7 @@ Rules: educational only; no broker names, signals, referral links, profit screen
 6 Moving the stop loss turns -20 into -60 - DONE
 7 POV: bought the top (FOMO), the next bus comes - DONE
 8 Support becomes resistance (role reversal, not always) - DONE
-9 10 losses in a row: 10% risk leaves 35%, 1% risk leaves 90%
+9 10 losses in a row: 10% risk leaves 35%, 1% risk leaves 90% - DONE
 10 Gold lot size: at many brokers 1 lot = 100 oz; $1 move = $100 (0.01 lot = $1); check the broker
 11 40% win rate with 1:2 risk-reward = +2R per 10 trades before costs
 12 News candles: spread widens, slippage; check the calendar
