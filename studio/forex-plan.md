@@ -14,7 +14,7 @@ Rules: educational only; no broker names, signals, referral links, profit screen
 9 10 losses in a row: 10% risk leaves 35%, 1% risk leaves 90% - DONE
 10 Gold lot size: at many brokers 1 lot = 100 oz; $1 move = $100 (0.01 lot = $1); check the broker - DONE
 11 40% win rate with 1:2 risk-reward = +2R per 10 trades before costs - DONE
-12 News candles: spread widens, slippage; check the calendar
+12 News candles: spread widens, slippage; check the calendar - DONE
 13 Overtrading: 20 trades = 20 costs
 14 Trend: higher highs and higher lows
 15 False breakout: wait for a close or a retest
